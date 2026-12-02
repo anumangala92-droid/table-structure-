@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <h1>my doctor appointment</h1>
+        <p>please register for an appointment</p>
+        <hr>
+        <form>
+            <fieldset>
+                <legend>personal details</legend>
+                <label>name</label>
+                <input type="text" placeholder="enter name">
+                <br>
+                <label>patient ID</label>
+                <input type="text" placeholder="enter patient ID">
+                <br><br>
+                 <label>date</label>
+                    <input type="date">
+                </fieldset>
+                <fieldset>
+                    <legend>your visit</legend>
+                    <label>select your doctor</label>
+                    <br>
+                    <select>
+                        <option value="">select your doctor</option>
+                        
+                        <option value="dr smith">Dr. Smith</option>
+                        <option value="dr johnson">Dr. Johnson</option>
+                        <option value="dr williams">Dr. Williams</option>
+                    </select>
+                    <label>why are you visiting?</label>
+                    
+                    <input type="radio" name="reason" value="fever" id="fever">
+                    <label for="fever">Fever</label>
+                    <br>
+                    <input type="radio" name="reason" value="cough" id="cough">
+                    <label for="cough">Cough</label>
+                    <br>
+                    <input type="radio" name="reason" value="headache" id="headache">
+                    <label for="headache">Headache</label>
+                   <textarea rows="7" placeholder="describe your pain in stomach"></textarea>
+
+                </fieldset>
+        </form>
+    </body>
+</html>
